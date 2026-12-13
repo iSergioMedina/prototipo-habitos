@@ -1,34 +1,16 @@
 package com.sergio.prototipohabitos.ui.theme
 
 import androidx.compose.material3.Typography
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-// Set of Material typography styles to start with
-val Typography = Typography(
-    bodyLarge = TextStyle(
-        fontFamily = FontFamily.Default,
-        fontWeight = FontWeight.Normal,
-        fontSize = 16.sp,
-        lineHeight = 24.sp,
-        letterSpacing = 0.5.sp
-    )
-    /* Other default text styles to override
-    titleLarge = TextStyle(
-        fontFamily = FontFamily.Default,
-        fontWeight = FontWeight.Normal,
-        fontSize = 22.sp,
-        lineHeight = 28.sp,
-        letterSpacing = 0.sp
-    ),
-    labelSmall = TextStyle(
-        fontFamily = FontFamily.Default,
-        fontWeight = FontWeight.Medium,
-        fontSize = 11.sp,
-        lineHeight = 16.sp,
-        letterSpacing = 0.5.sp
-    )
-    */
+private val Base = Typography()
+
+val Tipografia = Typography(
+    headlineLarge = Base.headlineLarge.copy(fontWeight = FontWeight.ExtraBold),
+    headlineMedium = Base.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
+    titleLarge = Base.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+    titleMedium = Base.titleMedium.copy(fontWeight = FontWeight.Bold),
+    // Etiquetas de sección: se escriben en mayúsculas y con espaciado amplio.
+    labelMedium = Base.labelMedium.copy(fontWeight = FontWeight.Bold, letterSpacing = 2.sp),
 )

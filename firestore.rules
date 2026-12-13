@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /habitos/{habitoId} {
+      function esDueno() {
+        return request.auth != null && resource.data.uid == request.auth.uid;
+      }
+      function datosValidos() {
+        let d = request.resource.data;
+        return d.uid == request.auth.uid
+          && d.nombre is string && d.nombre.size() > 0 && d.nombre.size() <= 40
+          && d.tipo in ['Construir', 'Eliminar']
+          && d.categoria in ['Salud', 'Fitness', 'Mente', 'Trabajo', 'Social']
+          && d.completadoHoy is bool
+          && d.racha is int && d.racha >= 0;
+      }
+      allow read, delete: if esDueno();
+      allow create: if request.auth != null && datosValidos();
+      allow update: if esDueno() && datosValidos();
+    }
+  }
+}

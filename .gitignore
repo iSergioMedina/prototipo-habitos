@@ -1,0 +1,20 @@
+# Compilación y Gradle
+build/
+.gradle/
+.gradle-user/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Configuración local e IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Secretos (nunca en el repositorio)
+*.jks
+*.keystore
+keystore.properties
+app/google-services.json

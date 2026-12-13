@@ -135,7 +135,7 @@ fun PantallaDemo(
             .padding(PaddingValues(horizontal = 16.dp, vertical = 12.dp)),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        Column {
+        Column(Modifier.fillMaxWidth()) {
             ChipDemostracion(Modifier.align(Alignment.End))
             Text(titulo, style = MaterialTheme.typography.headlineLarge)
             if (subtitulo != null) {

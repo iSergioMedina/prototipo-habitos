@@ -5,7 +5,7 @@ import java.util.Calendar
 import java.util.Date
 import java.util.Locale
 
-private val espanol = Locale("es", "MX")
+private val espanol = Locale.forLanguageTag("es-MX")
 
 /** Fecha del día, por ejemplo "Domingo 13 de diciembre". */
 fun fechaDeHoy(fecha: Date = Date()): String =

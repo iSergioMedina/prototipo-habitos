@@ -136,6 +136,10 @@ python3 scripts/prueba_reglas.py     # prueba dinámica de las reglas publicadas
 |---|---|---|
 | <img src="docs/capturas/habitos-lista.png" width="220" alt="Lista"> | <img src="docs/capturas/menu-editar-borrar.png" width="220" alt="Editar o borrar"> | <img src="docs/capturas/formulario-editar.png" width="220" alt="Edición"> |
 
+| Confirmación de borrado | Lista después de editar | Victoria del día |
+|---|---|---|
+| <img src="docs/capturas/borrar-confirmacion.png" width="220" alt="Confirmación de borrado"> | <img src="docs/capturas/habitos-editado.png" width="220" alt="Lista después de editar"> | <img src="docs/capturas/victoria-del-dia.png" width="220" alt="Victoria del día"> |
+
 ### Maquetas
 
 | Hoy | Nutrición |
@@ -173,6 +177,14 @@ python3 scripts/prueba_reglas.py     # prueba dinámica de las reglas publicadas
 **Usuarios anónimos en Authentication**
 
 <img src="docs/capturas/firebase-auth.png" width="700" alt="Usuarios anónimos en Authentication">
+
+**Documento actualizado desde la app**
+
+<img src="docs/capturas/firebase-firestore-actualizado.png" width="700" alt="Documento actualizado desde la app">
+
+**Reglas de seguridad publicadas**
+
+<img src="docs/capturas/firebase-reglas.png" width="700" alt="Reglas de seguridad publicadas">
 
 ## Autor
 

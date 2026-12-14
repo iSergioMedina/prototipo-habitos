@@ -126,13 +126,53 @@ python3 scripts/prueba_reglas.py     # prueba dinámica de las reglas publicadas
 
 ## Capturas
 
-| Hábitos (lista) | Formulario | Confirmación de borrado |
-|---|---|---|
-| _pendiente: docs/capturas/lista.png_ | _pendiente: docs/capturas/formulario.png_ | _pendiente: docs/capturas/borrar.png_ |
+### Hábitos (funcional)
 
-| Hoy | Nutrición | Entrenamiento | Perfil |
-|---|---|---|---|
-| _pendiente_ | _pendiente_ | _pendiente_ | _pendiente_ |
+| Sin hábitos | Formulario nuevo | Vista previa en vivo |
+|---|---|---|
+| <img src="docs/capturas/habitos-vacio.png" width="220" alt="Sin hábitos"> | <img src="docs/capturas/formulario-nuevo.png" width="220" alt="Formulario nuevo"> | <img src="docs/capturas/formulario-sugerencia.png" width="220" alt="Vista previa en vivo"> |
+
+| Lista | Editar o borrar | Edición |
+|---|---|---|
+| <img src="docs/capturas/habitos-lista.png" width="220" alt="Lista"> | <img src="docs/capturas/menu-editar-borrar.png" width="220" alt="Editar o borrar"> | <img src="docs/capturas/formulario-editar.png" width="220" alt="Edición"> |
+
+### Maquetas
+
+| Hoy | Nutrición |
+|---|---|
+| <img src="docs/capturas/hoy.png" width="220" alt="Hoy"> | <img src="docs/capturas/nutricion.png" width="220" alt="Nutrición"> |
+
+| Entrenamiento | Perfil |
+|---|---|
+| <img src="docs/capturas/entrenamiento.png" width="220" alt="Entrenamiento"> | <img src="docs/capturas/perfil.png" width="220" alt="Perfil"> |
+
+### Implementación
+
+**Estructura de paquetes**
+
+<img src="docs/capturas/estructura-paquetes.png" width="360" alt="Estructura de paquetes">
+
+**Repositorio: sesión anónima y consulta**
+
+<img src="docs/capturas/repositorio-1.png" width="700" alt="Repositorio: sesión anónima y consulta">
+
+**Repositorio: escucha en tiempo real**
+
+<img src="docs/capturas/repositorio-2.png" width="700" alt="Repositorio: escucha en tiempo real">
+
+**Repositorio: actualizar, borrar y completar**
+
+<img src="docs/capturas/repositorio-3.png" width="700" alt="Repositorio: actualizar, borrar y completar">
+
+### Firebase
+
+**Documentos en Cloud Firestore**
+
+<img src="docs/capturas/firebase-firestore.png" width="700" alt="Documentos en Cloud Firestore">
+
+**Usuarios anónimos en Authentication**
+
+<img src="docs/capturas/firebase-auth.png" width="700" alt="Usuarios anónimos en Authentication">
 
 ## Autor
 
